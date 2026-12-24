@@ -1,0 +1,85 @@
+{
+ "_": "Estilo anime: vale para qualquer personagem. O arquivo do personagem so traz o que e dele (config/<nome>.json) e pode sobrepor qualquer chave.",
+ "limpa_px": 0.6,
+ "acabamento": {
+  "sigma_px": 0.5,
+  "nitidez": 0.33
+ },
+ "rim": {
+  "dir": [
+   -0.8,
+   0.6
+  ],
+  "corte": 0.5,
+  "larg_px": 2.5
+ },
+ "linhas": {
+  "larg_px": 1.06,
+  "tinta": [
+   0.054,
+   0.042,
+   0.044
+  ],
+  "sem_par": 0.6,
+  "mesmo_grupo": 0.6,
+  "fundo": {
+   "_": 1.0
+  },
+  "degrau_A": 0.02,
+  "degrau_alfa": 0.6,
+  "fator_desenho": 1.06,
+  "ganho_pares": 0.82,
+  "fundo_larg_px": 0.5,
+  "fundo_cor": "#14141C",
+  "pares": {}
+ },
+ "tex": {
+  "tira_px": 2.2,
+  "anel_px": 2.8,
+  "anel_mistura": 0.6,
+  "anel_peca": 0.25,
+  "anel_gruda": 3.0,
+  "anel_expo": 4.0,
+  "expo": 2.0,
+  "costura": 0.06,
+  "contorno": "chave",
+  "fluxo": 1,
+  "rosto_vetor": 1,
+  "ganho_rim": 1.0,
+  "acabamento": {
+   "sigma_px": 0.3,
+   "nitidez": 0.3
+  },
+  "rosto": {
+   "pele": "pele_cabeca",
+   "cobre": [
+    "cabelo"
+   ],
+   "olho_longe": [
+    26,
+    48,
+    60
+   ],
+   "olho_vira": [
+    -104,
+    -97,
+    -88
+   ],
+   "some": [
+    95,
+    118
+   ]
+  },
+  "decalques": [],
+  "anel_min": 0.8,
+  "anel_corre": 1.5,
+  "anel_alisa": 2.5,
+  "alheio_px": 5.0,
+  "viu_px": [
+   4,
+   9
+  ],
+  "faixa_px": 9.0,
+  "subpixel": 1
+ }
+}
