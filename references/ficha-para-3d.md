@@ -14,6 +14,8 @@ da ficha e notas. É um módulo opcional, com ambiente Python próprio; os filme
 
 ## Requisitos da prancha
 
+Sem prancha no pedido: `references/pranchas-e-custos.md` (como obter e portão de custo).
+
 Cinco figuras lado a lado, da mesma altura, em pé, braços baixos e afastados do corpo, fundo liso e escuro, nesta ordem: 3/4 frente, frente, perfil,
 3/4 costas, costas. Outra ordem: `recortar --ordem`. O resto da prancha é ignorado. Fundo claro, menos vistas ou figuras encostadas: peça outra prancha.
 Roupa quase da cor do fundo funciona, mas confira o recorte com atenção.

@@ -14,6 +14,12 @@ Blender, three.js nem IA generativa de vídeo: modelos, câmera, luz e trilha s�
 
 Antes do render final, a skill monta um storyboard e espera a sua aprovação. `--auto` pula essa parada e assume 720p.
 
+**Imagens por serviços de terceiros:** a skill nunca gera imagem em serviço externo (Nano Banana, GPT, ElevenLabs etc.) sem o seu OK. Antes, ela informa o
+serviço, a quantidade, o custo previsto quando for possível estimar e o que sai da sua máquina. Isso vale também com `--auto`.
+
+**Prancha de referência:** se você não enviar uma, a skill usa a `model-sheet`, quando instalada. Sem ela, você escolhe entre enviar uma prancha, receber um
+prompt pronto, conectar um serviço por MCP ou seguir sem prancha.
+
 ## Requisitos
 
 - Mac com Apple Silicon
@@ -46,7 +52,7 @@ Abra uma sessão nova do Claude Code depois de instalar.
 | Pasta | Conteúdo |
 |---|---|
 | `SKILL.md` | Fluxo que o Claude segue, flags e histórico de versões |
-| `references/` | Guias por estilo, roteiro, motor, pessoas, apresentador e ficha |
+| `references/` | Guias por estilo, roteiro, motor, pessoas, apresentador, ficha, pranchas e custos |
 | `scripts/` | Comandos: projeto, storyboard, prévia, render, fala, montagem e ficha |
 | `assets/motor/` | Motores de render: desenho, realista e apresentador |
 | `assets/pessoas/` | Seis pessoas realistas de exemplo |

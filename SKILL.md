@@ -9,7 +9,7 @@ description: >-
   "igual ao filme do falcão", "estilo anime/Ghibli em 3D sem Blender", "apresentador virtual", "avatar falando com fundo transparente",
   "ficha para 3D", "prancha em 3D", "model sheet para modelo 3D", ou /filme-3d-cpp. Não use quando pedirem Blender, Cycles ou
   three.js, vídeo por IA generativa, criar a prancha em si, edição de vídeo existente nem só narração em áudio.
-version: 1.3.0
+version: 1.3.1
 argument-hint: "[--anime|--desenho|--realista|--apresentador|--ficha] [--auto] [--resolucao 480|720|1080|2k|4k] [ideia, roteiro ou áudio]"
 ---
 
@@ -39,7 +39,7 @@ Modelar e renderizar é caro; mudar texto ou uma imagem parada é barato. Por is
 | `--apresentador` | Avatar do umbigo para cima que fala um áudio; quadrado, transparente, entregue em **WebM** |
 | `--ficha IMG` | Prancha com cinco vistas → personagem 3D em estilo anime, com giro de 360°. Só no nível baixo (uma rodada) |
 | `--resolucao X` | 480, 720, 1080, 2k ou 4k |
-| `--auto` | 720p se a resolução não foi dita, e sem parar para aprovar o storyboard |
+| `--auto` | 720p se a resolução não foi dita, e sem parar para aprovar o storyboard. Não autoriza gasto com serviço de terceiros |
 
 Flags também valem em texto corrido ("em desenho", "em 4K"). Resolva o que falta assim:
 
@@ -51,6 +51,8 @@ Flags também valem em texto corrido ("em desenho", "em 4K"). Resolva o que falt
   trilha. O portão do storyboard vale igual.
 - **`--ficha`:** leia `references/ficha-para-3d.md` e siga só ele; o resto deste arquivo não se aplica. Só estilo anime: não pergunte estilo nem
   resolução. Ferramenta: `scripts/ficha.py`.
+- **Geração por terceiros exige OK, com ou sem `--auto`.** Antes de criar qualquer imagem em serviço externo (Nano Banana, GPT/Codex, ElevenLabs,
+  DaVinci...), direto ou por outra skill, diga serviço, quantidade, custo previsto e o que sai da máquina, e espere. Regras em `references/pranchas-e-custos.md`.
 - **`--auto` só vem do autor.** Não ligue por conta própria nem mude `"auto"` no `plano.json` para passar do portão.
 
 Ajude a escolher com ordem de grandeza: 30 s em desenho, 16:9, num M3 Pro. São projeções por número de pixels a partir de um filme medido;
@@ -77,6 +79,10 @@ Leia `references/roteiro.md` antes: ele traz a entrevista, os insumos a pedir e 
 - **Veio só uma ideia:** já proponha a história em 2 ou 3 frases junto com as perguntas; com a resposta, escreva o roteiro.
 - **`--auto` com uma ideia que já tem quem, onde e o que acontece:** escreva o roteiro com os padrões, liste o que assumiu e siga.
   Se não houver história nenhuma, faça uma pergunta só; não há o que filmar sem isso.
+
+**Prancha de referência.** Se o autor enviou, use a dele. Se falta a do personagem ou objeto principal, leia `references/pranchas-e-custos.md`: a skill `model-sheet` é a
+primeira escolha, depois do OK de custo; sem ela, ofereça enviar uma prancha, receber um prompt pronto, conectar um serviço por MCP ou seguir sem.
+Resolva isso na mesma mensagem das perguntas do roteiro.
 
 Sem `--auto`, mostre o roteiro, termine o turno e espere a correção ou o OK antes de modelar. Se o autor entregou um roteiro completo ou já disse
 para seguir, não pare aqui.
@@ -167,6 +173,11 @@ Não edite `src/` durante o render: os shaders são lidos do disco a cada plano.
 Correção pedida como "em 17 s, X mais longe de Y": mude só aquilo, mostre um storyboard do trecho, espere o OK (salvo `--auto`) e use `--refazer`.
 
 ## Changelog
+
+### 1.3.1 — 2026-12-24
+
+- feat: aprovação obrigatória, com previsão de custo, antes de gerar imagem em serviço de terceiros; vale também com `--auto`.
+- feat: sem prancha no pedido, prioriza a skill `model-sheet`; na falta dela, oferece enviar prancha, receber prompt, conectar serviço por MCP ou seguir sem.
 
 ### 1.3.0 — 2026-12-24
 

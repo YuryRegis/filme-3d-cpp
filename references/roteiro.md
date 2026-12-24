@@ -8,7 +8,7 @@ Pergunte só o que o pedido não respondeu, tudo de uma vez e em dois blocos: **
 | Pergunta | Obrigatória? | Padrão, se não vier |
 |---|---|---|
 | O que acontece, em 1 a 3 frases, e **como termina**? | Sim | Propor uma história curta e esperar o OK |
-| Quem é o personagem ou objeto principal? Tem imagens (frente, lado, costas, 3/4)? | Sim, o quem | Sem imagem: inventar e aprovar no storyboard |
+| Quem é o personagem ou objeto principal? Tem imagens (frente, lado, costas, 3/4)? | Sim, o quem | Sem prancha: seguir `references/pranchas-e-custos.md` |
 | Estilo: desenho ou realista? | Sim | Nenhum: perguntar |
 | Resolução: 480p, 720p, 1080p, 2K ou 4K? | Sim, salvo `--auto` | 720p no `--auto` |
 | Tem de 1 a 3 imagens do visual que quer? | Recomendada | Usar o visual padrão do motor |

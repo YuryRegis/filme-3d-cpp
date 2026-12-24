@@ -11,7 +11,7 @@ Para colocá-lo sobre um vídeo que já tem a mesma fala, siga `references/sobre
 |---|---|
 | Áudio da fala | Obrigatório. Ele define a duração. Só texto? Peça a gravação |
 | Resolução | Pergunte, como nos outros estilos. Para sobrepor num canto, 480 basta |
-| Personagem | O que vem pronto (robô neutro, com o rosto num visor) ou outro. Para outro, peça a ficha: frente, 3/4, perfil, costas, expressões, roupa |
+| Personagem | O que vem pronto (robô neutro, com o rosto num visor) ou outro. Para outro, peça a ficha (sem ela, `pranchas-e-custos.md`): frente, 3/4, perfil, costas, expressões, roupa |
 | Logo da roupa | Arquivo oficial, PNG com fundo transparente. Nunca redesenhe. O autor fornece |
 
 O robô serve para provar o fluxo, para rascunho e como apresentador sem marca. Para um personagem próprio, reescreva `src/assets/avatar.cpp` e
