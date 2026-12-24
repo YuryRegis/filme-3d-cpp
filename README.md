@@ -60,3 +60,10 @@ Abra uma sessão nova do Claude Code depois de instalar.
 - `--ficha` só tem o nível baixo: uma rodada, com defeitos esperados no rosto, nas mãos e nas mangas. Logo ou estampa sai espelhado em parte
   do giro. O personagem não tem esqueleto nem entra nos filmes do motor C++.
 - Um personagem novo para o apresentador precisa ser modelado; o pacote traz só o robô.
+
+## Licença
+
+Copyright (C) 2026 Yury Regis
+
+Distribuído sob a [GNU General Public License, versão 3](LICENSE) (`GPL-3.0-only`). Você pode usar, estudar, modificar e distribuir. Se distribuir
+este código ou uma versão modificada, mantenha os avisos de autoria e ofereça o código-fonte sob a mesma licença. Sem garantia de nenhum tipo.
