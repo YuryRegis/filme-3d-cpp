@@ -2,15 +2,15 @@
 name: filme-3d-cpp
 description: >-
   Gera filme 3D com motor próprio em C++/Metal (sem Blender, three.js ou IA generativa), do roteiro ao MP4 com som: entrevista o
-  autor, modela em código, monta storyboard, espera aprovação e renderiza de 480p a 4K, em desenho animado (--anime ou --desenho),
+  autor, modela em código, monta storyboard, espera aprovação e renderiza de 480p a 4K, em desenho animado (--desenho),
   realista (--realista) ou apresentador virtual (--apresentador: avatar que fala um áudio, em WebM transparente). Também transforma
-  uma ficha de personagem com cinco vistas em modelo 3D anime com giro de 360° (--ficha). Com --auto, assume 720p e dispensa a
+  uma ficha de personagem com cinco vistas em modelo 3D anime com giro de 360° (--anime). Com --auto, assume 720p e dispensa a
   aprovação. Use sempre que pedir filme, curta, animação, cena ou take 3D "em C++", "com o nosso motor", "com o render próprio",
   "igual ao filme do falcão", "estilo anime/Ghibli em 3D sem Blender", "apresentador virtual", "avatar falando com fundo transparente",
   "ficha para 3D", "prancha em 3D", "model sheet para modelo 3D", ou /filme-3d-cpp. Não use quando pedirem Blender, Cycles ou
   three.js, vídeo por IA generativa, criar a prancha em si, edição de vídeo existente nem só narração em áudio.
-version: 1.3.1
-argument-hint: "[--anime|--desenho|--realista|--apresentador|--ficha] [--auto] [--resolucao 480|720|1080|2k|4k] [ideia, roteiro ou áudio]"
+version: 1.4.0
+argument-hint: "[--desenho|--realista|--apresentador|--anime] [--auto] [--resolucao 480|720|1080|2k|4k] [ideia, roteiro ou áudio]"
 ---
 
 # Filme 3D em C++
@@ -34,10 +34,10 @@ Modelar e renderizar é caro; mudar texto ou uma imagem parada é barato. Por is
 
 | Flag | Efeito |
 |---|---|
-| `--anime` ou `--desenho` | Estilo desenho: cor chapada, traço a tinta, fundo pintado |
+| `--desenho` | Estilo desenho: cor chapada, traço a tinta, fundo pintado |
 | `--realista` | Estilo realista: luz física, materiais, desfoque de movimento |
 | `--apresentador` | Avatar do umbigo para cima que fala um áudio; quadrado, transparente, entregue em **WebM** |
-| `--ficha IMG` | Prancha com cinco vistas → personagem 3D em estilo anime, com giro de 360°. Só no nível baixo (uma rodada) |
+| `--anime IMG` | Prancha com cinco vistas → personagem 3D em estilo anime, com giro de 360°. Só no nível baixo (uma rodada) |
 | `--resolucao X` | 480, 720, 1080, 2k ou 4k |
 | `--auto` | 720p se a resolução não foi dita, e sem parar para aprovar o storyboard. Não autoriza gasto com serviço de terceiros |
 
@@ -49,7 +49,7 @@ Flags também valem em texto corrido ("em desenho", "em 4K"). Resolva o que falt
   perguntas aceitar só quatro opções, pergunte em texto. Com `--auto`, use 720p e avise. Resolução dita pelo autor sempre vence.
 - **`--apresentador`:** leia `references/apresentador.md` e siga o fluxo de lá. Para montá-lo sobre outro vídeo, `references/sobrepor-apresentador.md`. Exige um áudio de fala, que dá a duração; não há roteiro de planos nem
   trilha. O portão do storyboard vale igual.
-- **`--ficha`:** leia `references/ficha-para-3d.md` e siga só ele; o resto deste arquivo não se aplica. Só estilo anime: não pergunte estilo nem
+- **`--anime`:** leia `references/ficha-para-3d.md` e siga só ele; o resto deste arquivo não se aplica. Só estilo anime: não pergunte estilo nem
   resolução. Ferramenta: `scripts/ficha.py`.
 - **Geração por terceiros exige OK, com ou sem `--auto`.** Antes de criar qualquer imagem em serviço externo (Nano Banana, GPT/Codex, ElevenLabs,
   DaVinci...), direto ou por outra skill, diga serviço, quantidade, custo previsto e o que sai da máquina, e espere. Regras em `references/pranchas-e-custos.md`.
@@ -173,6 +173,11 @@ Não edite `src/` durante o render: os shaders são lidos do disco a cada plano.
 Correção pedida como "em 17 s, X mais longe de Y": mude só aquilo, mostre um storyboard do trecho, espere o OK (salvo `--auto`) e use `--refazer`.
 
 ## Changelog
+
+### 1.4.0 — 2026-12-24
+
+- feat: `--ficha` passa a se chamar `--anime` (prancha com cinco vistas → personagem 3D anime). `--ficha` deixa de existir.
+- feat: `--anime` deixa de ser sinônimo de `--desenho`; filme em desenho animado é só `--desenho`.
 
 ### 1.3.1 — 2026-12-24
 

@@ -7,10 +7,10 @@ Blender, three.js nem IA generativa de vídeo: modelos, câmera, luz e trilha s�
 
 | Flag | Resultado |
 |---|---|
-| `--desenho` ou `--anime` | Filme em desenho animado: cor chapada, traço a tinta e fundo pintado (MP4) |
+| `--desenho` | Filme em desenho animado: cor chapada, traço a tinta e fundo pintado (MP4) |
 | `--realista` | Filme com luz física, materiais e desfoque de movimento (MP4) |
 | `--apresentador` | Avatar que fala um áudio, com fundo transparente (WebM). Traz um robô de exemplo |
-| `--ficha IMAGEM` | Personagem 3D em estilo anime, com giro de 360°, a partir de uma prancha com cinco vistas |
+| `--anime IMAGEM` | Personagem 3D em estilo anime, com giro de 360°, a partir de uma prancha com cinco vistas |
 
 Antes do render final, a skill monta um storyboard e espera a sua aprovação. `--auto` pula essa parada e assume 720p.
 
@@ -27,7 +27,7 @@ prompt pronto, conectar um serviço por MCP ou seguir sem prancha.
 - ffmpeg
 - Python 3 com Pillow
 - Apresentador com fala longa ou sobre outro vídeo: `numpy` e, para transcrever, `mlx_whisper`
-- `--ficha`: cerca de 1 GB de bibliotecas Python, instaladas num ambiente separado por `scripts/ficha.py instalar`
+- `--anime`: cerca de 1 GB de bibliotecas Python, instaladas num ambiente separado por `scripts/ficha.py instalar`
 
 ## Instalação
 
@@ -44,7 +44,7 @@ Abra uma sessão nova do Claude Code depois de instalar.
 /filme-3d-cpp --desenho em 480p: um barquinho de papel desce um riacho na chuva
 /filme-3d-cpp --realista em 720p: um farol acende ao entardecer
 /filme-3d-cpp --apresentador em 480p, usando o áudio fala.mp3
-/filme-3d-cpp --ficha personagem.png
+/filme-3d-cpp --anime personagem.png
 ```
 
 ## Estrutura
@@ -63,7 +63,7 @@ Abra uma sessão nova do Claude Code depois de instalar.
 
 - Só foi testada em um Mac com Apple Silicon.
 - `--realista` com pessoas chega a uma animação de cinema simples, não a uma filmagem.
-- `--ficha` só tem o nível baixo: uma rodada, com defeitos esperados no rosto, nas mãos e nas mangas. Logo ou estampa sai espelhado em parte
+- `--anime` só tem o nível baixo: uma rodada, com defeitos esperados no rosto, nas mãos e nas mangas. Logo ou estampa sai espelhado em parte
   do giro. O personagem não tem esqueleto nem entra nos filmes do motor C++.
 - Um personagem novo para o apresentador precisa ser modelado; o pacote traz só o robô.
 
